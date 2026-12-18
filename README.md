@@ -16,7 +16,7 @@ Nome do arquivo: `<familia>_<cor ou tipo>_<detalhe>_v<k>.<ext>`, minúsculas, h�
 | família | produto | pastas | arquivos |
 |---|---|---|---|
 | bola | Lancheira Bola 1007 (fabricação própria) | `bola/` (legado: os kits do Bling apontam para ela, não mover), `bola/video/`, `ml/bola/`, `ml/bola-azul/`, `ml/bola-rosa/`, `shopee/bola/` | 23 + 4 + 25 + 18 + 16 + 5 |
-| roda | Pote Roda 1008 (fabricação própria) | `roda/`, `roda/video/`, `ml/roda/`, `shopee/roda/` | 15 + 4 + 7 + 13 |
+| roda | Pote Roda 1008 (fabricação própria) | `roda/`, `roda/video/`, `ml/roda/`, `shopee/roda/` | 15 + 4 + 8 + 13 |
 | copo-bola | Copo Bola de futebol com canudo 300 ml (Injetemp) | `ml/copo-bola/` | 83 |
 | garrafinha-bola | Garrafinha (squeeze) Bola 300 ml (Injetemp) | `garrafinha-bola/` | 19 |
 | copo-tropical | Copos coco e abacaxi com canudo (Injetemp) | `copo-tropical/`, `ml/copo-tropical/`, `shopee/copo-tropical/` | 26 + 21 + 21 |
